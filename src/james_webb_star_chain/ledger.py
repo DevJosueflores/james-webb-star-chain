@@ -57,8 +57,10 @@ class Ledger:
         if not self.path.exists():
             return []
         records: list[dict[str, Any]] = []
+        # Not splitlines(): it also splits on characters such as U+2028, which
+        # canonical_json() leaves unescaped inside strings.
         for line_number, line in enumerate(
-            self.path.read_text(encoding="utf-8").splitlines(), start=1
+            self.path.read_text(encoding="utf-8").split("\n"), start=1
         ):
             if not line.strip():
                 continue
@@ -143,8 +145,17 @@ class Ledger:
             return Verification(False, 0, str(exc))
 
     def verify_file(self, asset_id: str, file_path: str | Path) -> bool:
-        """Return True when a local copy matches the latest record for an asset."""
-        matches = [r for r in self.records() if r.get("asset_id") == asset_id]
+        """Return True when a local copy matches the latest record for an asset.
+
+        Raises ValueError when the hash chain is broken, because a tampered
+        record cannot vouch for any file.
+        """
+        records = self.records()
+        verification = self.verify_records(records)
+        if not verification.ok:
+            raise ValueError(f"refusing to trust a broken ledger: {verification.error}")
+
+        matches = [r for r in records if r.get("asset_id") == asset_id]
         if not matches:
             raise KeyError(f"asset not found in ledger: {asset_id}")
         digest, size = sha256_file(file_path)
