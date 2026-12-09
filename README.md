@@ -4,6 +4,8 @@
 
 **Preserve the record. Prove the bytes. Keep science recoverable.**
 
+![James Webb Star Chain capture-to-preservation loop](docs/architecture-loop.gif)
+
 James Webb Star Chain is an open-source prototype for decentralized preservation and
 provenance of James Webb Space Telescope archive files. It registers a
 cryptographic fingerprint and scientific metadata for each file in an
@@ -70,7 +72,8 @@ PYTHONPATH=src python3 -m james_webb_star_chain --help
 
 ## Architecture
 
-![James Webb Star Chain architecture skeleton](docs/architecture.svg)
+The visual skeleton above is also available as an editable
+[SVG source](docs/architecture.svg).
 
 ```text
 JWST public archive
