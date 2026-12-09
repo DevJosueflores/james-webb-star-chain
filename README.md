@@ -1,5 +1,7 @@
 # James Webb Star Chain
 
+[![Tests](https://github.com/DevJosueflores/james-webb-star-chain/actions/workflows/tests.yml/badge.svg)](https://github.com/DevJosueflores/james-webb-star-chain/actions/workflows/tests.yml)
+
 **Preserve the record. Prove the bytes. Keep science recoverable.**
 
 James Webb Star Chain is an open-source prototype for decentralized preservation and
@@ -86,7 +88,7 @@ Ingestion worker ----> replicated file storage (archives / IPFS / mirrors)
 The local JSONL chain in this MVP is the first step. The roadmap anchors
 periodic Merkle roots to a public blockchain/DLT, adds signed custodian
 records, replica health checks, and community mirror nodes. See
-[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/ROADMAP.md](docs/ROADMAP.md).
 
 ## Roadmap
 
