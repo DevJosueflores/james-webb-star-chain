@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "james-webb-star-chain"
+version = "0.1.0"
+description = "Verifiable fingerprints and provenance records for James Webb archive files"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Dev Josué Flores" }]
+keywords = ["jwst", "provenance", "sha256", "distributed-ledger", "open-science"]
+
+[project.scripts]
+james-webb-star-chain = "james_webb_star_chain.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
