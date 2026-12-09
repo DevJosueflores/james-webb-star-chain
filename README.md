@@ -70,6 +70,8 @@ PYTHONPATH=src python3 -m james_webb_star_chain --help
 
 ## Architecture
 
+![James Webb Star Chain architecture skeleton](docs/architecture.svg)
+
 ```text
 JWST public archive
         |
