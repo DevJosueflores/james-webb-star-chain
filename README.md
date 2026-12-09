@@ -4,7 +4,7 @@
 
 **Preserve the record. Prove the bytes. Keep science recoverable.**
 
-![James Webb Star Chain capture-to-preservation loop](docs/architecture-loop.gif)
+![James Webb Star Chain capture-to-preservation loop](docs/architecture-loop.gif?v=2)
 
 ![James Webb Star Chain recovery and community loop](docs/recovery-loop.gif)
 
