@@ -6,6 +6,8 @@
 
 ![James Webb Star Chain capture-to-preservation loop](docs/architecture-loop.gif)
 
+![James Webb Star Chain recovery and community loop](docs/recovery-loop.gif)
+
 James Webb Star Chain is an open-source prototype for decentralized preservation and
 provenance of James Webb Space Telescope archive files. It registers a
 cryptographic fingerprint and scientific metadata for each file in an
